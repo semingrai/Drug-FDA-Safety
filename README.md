@@ -4,4 +4,3 @@
 - Decisions: login details stay in .env, which Git ignores, so the password never reaches GitHub. data/ is ignored because the files are too big. data/2005q1_part2.json is the practice file only; the backtest warnings will decide the real years.
 - Review: fetchone returns one row of the answer, not the SQL text. pgAdmin is only a window; PostgreSQL is the server.
 - Open: choose the 3–5 FDA warnings and verify their dates. Decide how to handle AI-written code in the CS50 files, since CS50's honesty page calls it "not reasonable".
-- Next: Phase 1, database design. Start with: what would a report with 3 drugs and 2 reactions look like in one big table, and what goes wrong?
